@@ -320,7 +320,7 @@ GameObject:
   - component: {fileID: 925435235}
   - component: {fileID: 925435234}
   - component: {fileID: 925435233}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: BackWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -512,8 +512,8 @@ GameObject:
   - component: {fileID: 1144982221}
   - component: {fileID: 1144982220}
   - component: {fileID: 1144982219}
-  m_Layer: 0
-  m_Name: Wall
+  m_Layer: 3
+  m_Name: LeftWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -911,7 +911,7 @@ GameObject:
   - component: {fileID: 1579201564}
   - component: {fileID: 1579201563}
   - component: {fileID: 1579201562}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: RightWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1541,6 +1541,7 @@ GameObject:
   - component: {fileID: 1975838575}
   - component: {fileID: 1975838576}
   - component: {fileID: 1975838578}
+  - component: {fileID: 1975838579}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1636,6 +1637,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
   target: {fileID: 1696731930}
   offset: {x: -6, y: 6, z: -6}
+--- !u!114 &1975838579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1975838574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81da6e76acdc2f94684a8a44f2c5da3c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WallFader
+  target: {fileID: 1696731930}
+  wallMask:
+    serializedVersion: 2
+    m_Bits: 8
+  radius: 0.5
+  debugLog: 0
 --- !u!1 &2041872923
 GameObject:
   m_ObjectHideFlags: 0
